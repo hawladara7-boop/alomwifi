@@ -1,0 +1,18 @@
+{
+  "name": "ALOM WiFi হিসাব",
+  "short_name": "ALOM WiFi",
+  "description": "গ্রাহক ব্যবস্থাপনা, মাসিক WiFi বিল, টাকা জমা, বকেয়া হিসাব ও ব্যাকআপ-রিস্টোর অ্যাপ।",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
